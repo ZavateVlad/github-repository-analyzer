@@ -1,0 +1,179 @@
+{
+  "timestamp": "2026-02-05 21:53:26",
+  "total_repositories": 5,
+  "analysis": {
+    "most_starred": {
+      "name": "tensorflow",
+      "full_name": "tensorflow/tensorflow",
+      "stars": 193616
+    },
+    "most_forked": {
+      "name": "tensorflow",
+      "full_name": "tensorflow/tensorflow",
+      "stars": 193616
+    },
+    "average_stars": 101103.8,
+    "total_stars": 505519,
+    "top_language": [
+      [
+        "Python",
+        3
+      ]
+    ]
+  },
+  "repositories": [
+    {
+      "name": "tensorflow",
+      "full_name": "tensorflow/tensorflow",
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "stars": 193616,
+      "forks": 75211,
+      "open_issues": 3286,
+      "language": "C++",
+      "created_at": "2015-11-07T01:19:20Z",
+      "updated_at": "2026-02-05T19:43:33Z",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "languages": {
+        "C++": 55.81,
+        "Python": 25.45,
+        "MLIR": 6.27,
+        "HTML": 4.24,
+        "Starlark": 4.08,
+        "Go": 1.21,
+        "C": 0.69,
+        "Java": 0.65,
+        "Jupyter Notebook": 0.44,
+        "Shell": 0.36,
+        "Go Template": 0.31,
+        "Objective-C++": 0.15,
+        "Objective-C": 0.09,
+        "CMake": 0.08,
+        "Smarty": 0.06,
+        "Swift": 0.05,
+        "Dockerfile": 0.02,
+        "C#": 0.01,
+        "Batchfile": 0.01,
+        "Ruby": 0.0,
+        "Perl": 0.0,
+        "Linker Script": 0.0,
+        "Cython": 0.0,
+        "Makefile": 0.0,
+        "CSS": 0.0,
+        "Vim Snippet": 0.0
+      }
+    },
+    {
+      "name": "pytorch",
+      "full_name": "pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "stars": 97176,
+      "forks": 26764,
+      "open_issues": 18018,
+      "language": "Python",
+      "created_at": "2016-08-13T05:26:41Z",
+      "updated_at": "2026-02-05T19:43:49Z",
+      "url": "https://github.com/pytorch/pytorch",
+      "languages": {
+        "Python": 60.95,
+        "C++": 31.16,
+        "Cuda": 2.82,
+        "C": 1.37,
+        "Objective-C++": 1.09,
+        "CMake": 0.6,
+        "Shell": 0.35,
+        "Metal": 0.29,
+        "Assembly": 0.25,
+        "Starlark": 0.25,
+        "HIP": 0.23,
+        "GLSL": 0.15,
+        "Jupyter Notebook": 0.14,
+        "Jinja": 0.08,
+        "JavaScript": 0.07,
+        "Java": 0.06,
+        "Batchfile": 0.06,
+        "Objective-C": 0.04,
+        "Dockerfile": 0.03,
+        "Makefile": 0.01,
+        "PowerShell": 0.01,
+        "Thrift": 0.01,
+        "GDB": 0.0,
+        "Linker Script": 0.0,
+        "Go Template": 0.0,
+        "HTML": 0.0,
+        "Vim Script": 0.0
+      }
+    },
+    {
+      "name": "keras",
+      "full_name": "keras-team/keras",
+      "description": "Deep Learning for humans",
+      "stars": 63752,
+      "forks": 19687,
+      "open_issues": 258,
+      "language": "Python",
+      "created_at": "2015-03-28T00:35:42Z",
+      "updated_at": "2026-02-05T19:40:01Z",
+      "url": "https://github.com/keras-team/keras",
+      "languages": {
+        "Python": 99.96,
+        "Shell": 0.04
+      }
+    },
+    {
+      "name": "scikit-learn",
+      "full_name": "scikit-learn/scikit-learn",
+      "description": "scikit-learn: machine learning in Python",
+      "stars": 64917,
+      "forks": 26670,
+      "open_issues": 2116,
+      "language": "Python",
+      "created_at": "2010-08-17T09:43:38Z",
+      "updated_at": "2026-02-05T19:40:04Z",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "languages": {
+        "Python": 92.49,
+        "Cython": 5.41,
+        "C++": 1.06,
+        "Shell": 0.35,
+        "C": 0.3,
+        "Meson": 0.23,
+        "CSS": 0.11,
+        "JavaScript": 0.03,
+        "Makefile": 0.01
+      }
+    },
+    {
+      "name": "opencv",
+      "full_name": "opencv/opencv",
+      "description": "Open Source Computer Vision Library",
+      "stars": 86058,
+      "forks": 56523,
+      "open_issues": 2731,
+      "language": "C++",
+      "created_at": "2012-07-19T09:40:17Z",
+      "updated_at": "2026-02-05T19:25:01Z",
+      "url": "https://github.com/opencv/opencv",
+      "languages": {
+        "C++": 87.3,
+        "C": 3.09,
+        "Python": 3.04,
+        "CMake": 2.05,
+        "Java": 1.54,
+        "Objective-C++": 0.78,
+        "Cuda": 0.69,
+        "Swift": 0.6,
+        "JavaScript": 0.49,
+        "Objective-C": 0.2,
+        "HTML": 0.08,
+        "Shell": 0.05,
+        "Perl": 0.03,
+        "PowerShell": 0.03,
+        "Kotlin": 0.01,
+        "TeX": 0.01,
+        "Batchfile": 0.0,
+        "Prolog": 0.0,
+        "Dockerfile": 0.0
+      }
+    }
+  ]
+}

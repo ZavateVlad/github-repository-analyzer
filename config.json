@@ -1,0 +1,10 @@
+{
+  "repositories": [
+    {"owner": "tensorflow", "repo": "tensorflow"},
+    {"owner": "pytorch", "repo": "pytorch"},
+    {"owner": "keras-team", "repo": "keras"},
+    {"owner": "scikit-learn", "repo": "scikit-learn"},
+    {"owner": "opencv", "repo": "opencv"}
+  ],
+  "min_stars": 1000
+}
